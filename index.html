@@ -15,7 +15,7 @@
   --text:#f1edff;
   --mute:#9a92bd;
   --p1:#a855f7;
-  --p2:#ec4899;https://www.roblox.com.ml/users/341773144035/profile
+  --p2:#ec4899;
 }
 
 /* Theme Variants */
@@ -209,10 +209,6 @@ main{max-width:900px;margin:0 auto;padding:10px 20px 90px}
 
 .views{display:flex;align-items:center;gap:6px;margin-left:4px;padding-left:12px;border-left:1px solid var(--line);letter-spacing:.04em;font-variant-numeric:tabular-nums}
 .views b{min-width:3ch;text-align:left}
-
-.livejoin{position:absolute;right:22px;bottom:22px;z-index:2;display:flex;align-items:center;gap:9px;font-family:Orbitron,sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.06em;color:#fff;padding:12px 18px;border-radius:14px;background:linear-gradient(90deg,var(--p1),var(--p2));box-shadow:0 8px 28px rgba(236,72,153,.35);transition:filter .2s,transform .2s;border:none;cursor:pointer}
-.livejoin:hover,.livejoin:focus-visible{filter:brightness(1.12);transform:translateY(-2px)}
-@media(max-width:480px){.livejoin{right:16px;bottom:16px;padding:10px 14px;font-size:.68rem}}
 
 .head{margin:10px 0 22px}
 .head h2{font-size:1.5rem}
@@ -449,9 +445,6 @@ footer{text-align:center;color:var(--mute);font-size:.8rem;padding:10px 0 30px}
     <div class="vid">
       <video src="video.mp4" autoplay muted loop playsinline></video>
     </div>
-    <button class="livejoin" data-url="https://www.roblox.com.pt/users/759472744935/profile">
-      ▶ JOIN LIVE SERVER
-    </button>
   </section>
 
   <div class="head">
@@ -874,7 +867,7 @@ function closeBrowserModal() {
   iframe.src = 'about:blank';
 }
 
-document.querySelectorAll('.join, .livejoin').forEach(btn => {
+document.querySelectorAll('.join').forEach(btn => {
   btn.addEventListener('mouseenter', playHoverSound);
   btn.addEventListener('click', function(e) {
     e.preventDefault();
